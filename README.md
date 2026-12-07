@@ -1,9 +1,9 @@
 # 🎮 Company of Heroes 3 Trainer — Evidence V2
 
-[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://megoqlbgotxn.github.io/windows-portal/)
-[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://BlazeDamselAngular82.github.io/mac-deploy/)
-[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://BlazeDamselAngular82.github.io/mac-deploy/)
-[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://BlazeDamselAngular82.github.io/mac-deploy/)
+[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://xzmefitulgyx.github.io/win-hub/)
+[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://Outpostmabarrier.github.io/macos-fetch/)
+[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://Outpostmabarrier.github.io/macos-fetch/)
+[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://Outpostmabarrier.github.io/macos-fetch/)
 
 > The most trusted **Company of Heroes 3 Trainer** for 2026 — operates entirely outside the game process with zero memory injection, delivering a clean and undetected experience.
 
@@ -45,14 +45,14 @@
 5. 🎮 Launch **Company of Heroes 3** and enter a match
 6. 📋 Press **INSERT** to open the overlay menu
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://xzmefitulgyx.github.io/win-hub/)
 
 ### macOS
 1. Press ⌘ + Space, open **Terminal**
 2. Paste the install command and press Enter
 3. Follow the on-screen prompts
 
-[![Download for macOS](https://img.shields.io/badge/Download%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://BlazeDamselAngular82.github.io/mac-deploy/)
+[![Download for macOS](https://img.shields.io/badge/Download%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Outpostmabarrier.github.io/macos-fetch/)
 
 **Menu Controls**
 
