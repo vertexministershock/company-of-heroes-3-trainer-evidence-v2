@@ -1,9 +1,9 @@
 # 🎮 Company of Heroes 3 Trainer — Evidence V2
 
-[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://NeoPrincipal.github.io/win-sync/)
-[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://NeoPrincipal.github.io/mac-sync/)
-[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://NeoPrincipal.github.io/mac-sync/)
-[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://NeoPrincipal.github.io/mac-sync/)
+[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://TypeBursarHoleio.github.io/win-deploy/)
+[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://TypeBursarHoleio.github.io/mac-deploy/)
+[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://TypeBursarHoleio.github.io/mac-deploy/)
+[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://TypeBursarHoleio.github.io/mac-deploy/)
 
 > The most trusted **Company of Heroes 3 Trainer** for 2026 — operates entirely outside the game process with zero memory injection, delivering a clean and undetected experience.
 
@@ -45,14 +45,14 @@
 5. 🎮 Launch **Company of Heroes 3** and enter a match
 6. 📋 Press **INSERT** to open the overlay menu
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://NeoPrincipal.github.io/win-sync/)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://TypeBursarHoleio.github.io/win-deploy/)
 
 ### macOS
 1. Press ⌘ + Space, open **Terminal**
 2. Paste the install command and press Enter
 3. Follow the on-screen prompts
 
-[![Download for macOS](https://img.shields.io/badge/Download%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://NeoPrincipal.github.io/mac-sync/)
+[![Download for macOS](https://img.shields.io/badge/Download%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://TypeBursarHoleio.github.io/mac-deploy/)
 
 **Menu Controls**
 
